@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 — 2026-11-16
+
+- **Graph:** the branch filter no longer stretches across the toolbar when a branch name is long.
+
 ## 0.2.0 — 2026-10-29
 
 - **Graph:** the filter can show any one local or remote branch's history, not only all branches or

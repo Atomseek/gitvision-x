@@ -725,6 +725,15 @@
     border-radius: var(--gvx-radius);
     font: inherit;
     padding: 1px 4px;
+    /* A select is as wide as its longest option; with every branch listed, one long name would stretch it across the toolbar. */
+    max-width: 220px;
+    min-width: 0;
+    text-overflow: ellipsis;
+  }
+  .toolbar .filter {
+    display: flex;
+    min-width: 0;
+    flex: 0 1 auto;
   }
   .toolbar select:focus-visible,
   .toolbar button:focus-visible {
