@@ -6,9 +6,6 @@ GitVision X shows git blame for the line your cursor is on, quietly and fast, an
 follows your cursor. Hover the blame to see the line's history. It's one free extension with no CodeLens
 clutter and no paywalled views.
 
-> **Preview.** Inline blame, the commit graph, the time-travel slider and conflict resolution are ready to
-> use (see [Roadmap](#roadmap)).
-
 ## Features
 
 ### Blame on the current line
@@ -198,15 +195,6 @@ don't see blame twice. Nothing else in GitLens is changed, and you can decline.
 - Works with files on disk, including over Remote-SSH, where it runs on the remote machine. Dev Containers
   and WSL work the same way but haven't been tested yet. Virtual and web workspaces (such as vscode.dev)
   are not supported.
-
-## Roadmap
-
-| Milestone | Status |
-|---|---|
-| Inline blame with line history | Available (preview) |
-| Commit graph that follows your cursor | Available (preview) |
-| Time-travel slider for a file's history | Available (preview) |
-| Conflict resolution with a branch-structure map | Available (preview) |
 
 ## Feedback and contributing
 

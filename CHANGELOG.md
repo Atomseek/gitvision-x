@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0 — 2026-11-29
+
+- **GitVision X is out of preview.** Inline blame, the commit graph, time travel and conflict resolution
+  work as they did in 0.2.1.
+
 ## 0.2.1 — 2026-11-16
 
 - **Graph:** the branch filter no longer stretches across the toolbar when a branch name is long.
